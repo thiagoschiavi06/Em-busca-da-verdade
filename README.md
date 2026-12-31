@@ -5,6 +5,8 @@ depois de uma explosão conhecida como a Primeira Luz, decide
 investigar as cidades afetadas — e suas escolhas mudam o caminho da
 jornada.
 
+> ▶️ **[Jogar agora](https://thiagoschiavi06.github.io/Em-busca-da-verdade/)**
+
 ## Sobre o projeto
 
 Jogo de escolhas feito com HTML, CSS e JavaScript puro. Cada decisão
@@ -17,10 +19,6 @@ história.
 - CSS
 - JavaScript
 
-## Como jogar
-
-Abra o `index.html` no navegador, ou ative o GitHub Pages nas
-configurações do repositório para publicar o jogo.
 
 ---
 
